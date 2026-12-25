@@ -1,0 +1,16 @@
+# {{if $.Values.jenkins.splsJCasC }}
+#  {{- $agents : = $.Values.jenkins.splsJCasC.defaultagents }}
+#  {{- if $.Values.jenkins.splsJCasC.customagents }}
+#  {{- $agents : = deepCopy $.Values.jenkins.splsJCasC.defaultagents | merge $.Values.jenkins.splsJCasC.customagents }}
+#  {{- end }}
+
+#  jenkins:
+#   clouds:
+#    - kubernetes:
+#        name: "kubernetes"
+#        namespace: "{{ $.Values.jenkinsSubscriptionId }}"
+#        jenkinsUrl: "{{ $.Values.jenkins.url }}"
+#        jenkinsTunnel: "{{ $.Values.jenkins.tunnel }}"
+#        skipTlsVerify: {{ $.Values.jenkins.skipTlsVerify }}
+#        containerCapStr: "{{ $.Values.jenkins.splsJCasC.containerCapStr }}"
+#        templates:
