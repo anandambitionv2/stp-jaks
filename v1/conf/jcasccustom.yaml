@@ -1,3 +1,4 @@
+{{/*
 # {{if $.Values.jenkins.splsJCasC }}
 #  {{- $agents : = $.Values.jenkins.splsJCasC.defaultagents }}
 #  {{- if $.Values.jenkins.splsJCasC.customagents }}
@@ -14,3 +15,4 @@
 #        skipTlsVerify: {{ $.Values.jenkins.skipTlsVerify }}
 #        containerCapStr: "{{ $.Values.jenkins.splsJCasC.containerCapStr }}"
 #        templates:
+*/}}
